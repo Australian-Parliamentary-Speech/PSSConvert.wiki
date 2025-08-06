@@ -1,10 +1,8 @@
 A new home for general instructions related to cleaning or revising the pipeline.
 
-Checklist of Hansards looked at so far:
-
 # Data Review Status
 
-Track which datasets have been manually reviewed and validated.
+A checklist of Hansards looked at so far, tracking which datasets have been manually reviewed and validated.
 
 | Date | Reviewer | Notes |
 |------|----------|-------|
