@@ -4,6 +4,8 @@ A new home for general instructions and progress checklists related to cleaning 
 
 ## Data Review Status
 
+### Checklist
+
 A checklist of Hansards looked at so far, tracking which datasets have been manually reviewed and validated.
 
 | Date | Reviewer | Notes |
@@ -25,7 +27,7 @@ A checklist of Hansards looked at so far, tracking which datasets have been manu
 | 2004 Feb 19 | @NicoleLawder | |
 | 2014 Feb 26 | @NicoleLawder | looked at twice |
 
-## Instructions
+### Instructions
 
 1. **To add your review**: Click "Edit" (top right of this page)
 2. **Add your name** in the "Reviewer" column for dates you've checked
@@ -33,7 +35,7 @@ A checklist of Hansards looked at so far, tracking which datasets have been manu
 4. **Keep chronological order** when adding new entries
 5. **Save changes** with a descriptive commit message
 
-## Status Legend
+### Status Legend
 
 - ✅ **Validated**: Data structure confirmed, ready for import
 - ⚠️ **Issues Found**: Problems identified, needs attention  
