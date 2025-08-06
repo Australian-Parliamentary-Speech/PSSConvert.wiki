@@ -1,6 +1,8 @@
-A new home for general instructions related to cleaning or revising the pipeline.
+# The "Scraper" Wiki and Guide
 
-# Data Review Status
+A new home for general instructions and progress checklists related to cleaning or revising the pipeline.
+
+## Data Review Status
 
 A checklist of Hansards looked at so far, tracking which datasets have been manually reviewed and validated.
 
