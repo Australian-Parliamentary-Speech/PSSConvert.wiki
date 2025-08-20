@@ -8,6 +8,8 @@ A new home for general instructions and progress checklists related to cleaning 
 
 A checklist of Hansards looked at so far, tracking which datasets have been manually reviewed and validated.
 
+House:
+
 | Date | Reviewer | Notes |
 |------|----------|-------|
 | 1902 Jan 22 step 4 | @NicoleLawder | |
@@ -15,6 +17,7 @@ A checklist of Hansards looked at so far, tracking which datasets have been manu
 | 1911 Sep 13 step 4 | @NicoleLawder | |
 | 1916 | @NicoleLawder | |
 | 1924 | @NicoleLawder | |
+| 1928-03-02 | Rohan and Pat | No major issues |
 | 1931 Mar 17 | @NicoleLawder | |
 | 1940 Mar 1 | @NicoleLawder | |
 | 1948 Feb 27 | @NicoleLawder | |
@@ -26,6 +29,30 @@ A checklist of Hansards looked at so far, tracking which datasets have been manu
 | 1995 | @NicoleLawder | |
 | 2004 Feb 19 | @NicoleLawder | |
 | 2014 Feb 26 | @NicoleLawder | looked at twice |
+| Example Date | person's name | comment |
+
+Senate:
+
+| Date | Reviewer | Notes |
+|------|----------|-------|
+| 1902  | | |
+| 1906 |   | |
+| 1911 | | |
+| 1916 |   | |
+| 1924 |   | |
+| 1928 |  |   |
+| 1931  |  | |
+| 1940   |  | |
+| 1948|  | |
+| 1958 |  | |
+| 1962 |   | |
+| 1964 |  | |
+| 1977 |  | |
+| 1984 |  | |
+| 1995 |   | |
+| 2004|  | |
+| 2014  |  | |
+| Example Date | person's name | comment |
 
 ### Instructions
 
