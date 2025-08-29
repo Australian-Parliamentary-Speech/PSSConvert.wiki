@@ -21,6 +21,7 @@ House:
 | 1924 | @NicoleLawder | |
 | 1928-03-02 | Rohan and Pat | No major issues |
 | 1931 Mar 17 | @NicoleLawder | |
+| 1939-05-09 | @NicoleLawder | Issue with #NAME appearing instead of speech |
 | 1940 Mar 1 | @NicoleLawder | |
 | 1948 Feb 27 | @NicoleLawder | |
 | 1958 Mar 18 | @NicoleLawder | |
