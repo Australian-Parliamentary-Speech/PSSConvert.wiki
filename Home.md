@@ -12,7 +12,7 @@ House:
 
 | Date | Reviewer | Notes |
 |------|----------|-------|
-| 1902 Jan 22 step 4 | @NicoleLawder | |
+| 1902-01-22 | @NicoleLawder | A number of questions, raised in Issues log |
 | 1906 | @NicoleLawder | |
 | 1910-07-13 | @NicoleLawder | Issue with #NAME appearing instead of speech |
 | 1911 Sep 13 step 4 | @NicoleLawder | |
