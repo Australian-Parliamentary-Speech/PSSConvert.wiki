@@ -18,7 +18,7 @@ House:
 | 1910-07-13 | @NicoleLawder | Issue with #NAME appearing instead of speech |
 | 1911-09-13 | @NicoleLawder | |
 | 1916 | @NicoleLawder | |
-| 1919 | @NicoleLawder | looking at it now to make it a gold standard |
+| 1919-07-04 | @NicoleLawder | looking at it now to make it a gold standard |
 | 1924 | @NicoleLawder | |
 | 1928-03-02 | Rohan and Pat | No major issues |
 | 1931-03-17 | @NicoleLawder | |
