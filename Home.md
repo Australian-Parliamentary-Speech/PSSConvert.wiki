@@ -18,7 +18,7 @@ House:
 | 1910-07-13 | @NicoleLawder | Issue with #NAME appearing instead of speech |
 | 1911-09-13 | @NicoleLawder | |
 | 1916 | @NicoleLawder | |
-| 1919-07-04 | @NicoleLawder | looking at it now to make it a gold standard |
+| 1919-07-04 | @NicoleLawder | Done to gold standard. Sent to Eve and Pat to load 3/9/25 |
 | 1924 | @NicoleLawder | |
 | 1928-03-02 | Rohan and Pat | No major issues |
 | 1931-03-17 | @NicoleLawder | |
@@ -31,7 +31,7 @@ House:
 | 1977 | @NicoleLawder | |
 | 1984 | @NicoleLawder | |
 | 1995 | @NicoleLawder | |
-| 1998-03-10 | @NicoleLawder |To gold standard or close to it? |
+| 1998-03-10 | @NicoleLawder |Done to gold standard. Sent to Eve and Pat to load 29/8/25 |
 | 2004-02-19 | @NicoleLawder | |
 | 2013 | @NicoleLawder | lots of issues, awaiting fixes to look again |
 | 2014-02-26 | @NicoleLawder | looked at twice |
