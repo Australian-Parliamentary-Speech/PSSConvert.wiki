@@ -16,25 +16,25 @@ House:
 | 1902-01-22 | @NicoleLawder | A number of questions, raised in Issues log |
 | 1906 | @NicoleLawder | |
 | 1910-07-13 | @NicoleLawder | Issue with #NAME appearing instead of speech |
-| 1911 Sep 13 step 4 | @NicoleLawder | |
+| 1911-09-13 | @NicoleLawder | |
 | 1916 | @NicoleLawder | |
 | 1919 | @NicoleLawder | looking at it now to make it a gold standard |
 | 1924 | @NicoleLawder | |
 | 1928-03-02 | Rohan and Pat | No major issues |
-| 1931 Mar 17 | @NicoleLawder | |
+| 1931-03-17 | @NicoleLawder | |
 | 1939-05-09 | @NicoleLawder | Issue with #NAME appearing instead of speech |
-| 1940 Mar 1 | @NicoleLawder | |
-| 1948 Feb 27 | @NicoleLawder | |
-| 1958 Mar 18 | @NicoleLawder | |
+| 1940-03-01 | @NicoleLawder | |
+| 1948-02-27 | @NicoleLawder | |
+| 1958-03-18 | @NicoleLawder | |
 | 1962 | @NicoleLawder | |
 | 1964 | @NicoleLawder | |
 | 1977 | @NicoleLawder | |
 | 1984 | @NicoleLawder | |
 | 1995 | @NicoleLawder | |
 | 1998-03-10 | @NicoleLawder |To gold standard or close to it? |
-| 2004 Feb 19 | @NicoleLawder | |
+| 2004-02-19 | @NicoleLawder | |
 | 2013 | @NicoleLawder | lots of issues, awaiting fixes to look again |
-| 2014 Feb 26 | @NicoleLawder | looked at twice |
+| 2014-02-26 | @NicoleLawder | looked at twice |
 | Example Date | person's name | comment |
 
 Senate:
