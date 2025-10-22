@@ -10,32 +10,54 @@ A checklist of Hansards looked at so far, tracking which datasets have been manu
 
 House:
 
-| Date | Reviewer | Notes | |------|----------|-------|
+| Date | Reviewer | Notes | 
+|------|----------|-------|
 | 1901-05-29 | @NicoleLawder | Issue with #NAME appearing instead of speech |
 
 | 1902-01-22 | @NicoleLawder | Fixed some issues, sent what is hopefully gold standard via email 20/10/25 |
 
 | 1906 | @NicoleLawder | |
+
 | 1910-07-13 | @NicoleLawder | Issue with #NAME appearing instead of speech |
+
 | 1911-09-13 | @NicoleLawder | |
+
 | 1916 | @NicoleLawder | |
+
 | 1919-07-04 | @NicoleLawder | Done to gold standard. Sent to Eve and Pat to load 3/9/25 |
+
 | 1924 | @NicoleLawder | |
+
 | 1928-03-02 | Rohan and Pat | No major issues |
+
 | 1931-03-17 | @NicoleLawder | |
+
 | 1939-05-09 | @NicoleLawder | Issue with #NAME appearing instead of speech |
+
 | 1940-03-01 | @NicoleLawder | |
+
 | 1948-02-27 | @NicoleLawder | |
+
 | 1958-03-18 | @NicoleLawder | |
+
 | 1962 | @NicoleLawder | |
+
 | 1964 | @NicoleLawder | |
+
 | 1977 | @NicoleLawder | |
+
 | 1984 | @NicoleLawder | |
+
 | 1995 | @NicoleLawder | |
+
 | 1998-03-10 | @NicoleLawder |Done to gold standard. Sent to Eve and Pat to load 29/8/25 |
+
 | 2004-02-19 | @NicoleLawder | |
+
 | 2013 | @NicoleLawder | lots of issues, awaiting fixes to look again |
+
 | 2014-02-26 | @NicoleLawder | looked at twice |
+
 | Example Date | person's name | comment |
 
 Senate:
