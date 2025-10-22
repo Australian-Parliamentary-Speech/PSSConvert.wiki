@@ -10,10 +10,9 @@ A checklist of Hansards looked at so far, tracking which datasets have been manu
 
 House:
 
-| Date | Reviewer | Notes |
-|------|----------|-------|
+| Date | Reviewer | Notes | |------|----------|-------|
 | 1901-05-29 | @NicoleLawder | Issue with #NAME appearing instead of speech |
-| 1902-01-22 | @NicoleLawder | A number of questions, raised in Issues log |
+| 1902-01-22 | @NicoleLawder | Fixed some issues, sent what is hopefully gold standard via email |
 | 1906 | @NicoleLawder | |
 | 1910-07-13 | @NicoleLawder | Issue with #NAME appearing instead of speech |
 | 1911-09-13 | @NicoleLawder | |
