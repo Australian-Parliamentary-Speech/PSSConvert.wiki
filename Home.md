@@ -12,7 +12,7 @@ House:
 
 | Date | Reviewer | Notes | |------|----------|-------|
 | 1901-05-29 | @NicoleLawder | Issue with #NAME appearing instead of speech |
-| 1902-01-22 | @NicoleLawder | Fixed some issues, sent what is hopefully gold standard via email |
+| 1902-01-22 | @NicoleLawder | Fixed some issues, sent what is hopefully gold standard via email 20/10/25 |
 | 1906 | @NicoleLawder | |
 | 1910-07-13 | @NicoleLawder | Issue with #NAME appearing instead of speech |
 | 1911-09-13 | @NicoleLawder | |
