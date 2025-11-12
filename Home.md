@@ -14,7 +14,7 @@ House:
 |------|----------|-------|
 | 1901-05-29 | @NicoleLawder | Issue with #NAME appearing instead of speech |
 
-| 1902-01-22 | @NicoleLawder | Fixed some issues, sent what is hopefully gold standard via email 20/10/25 |
+| 1902-01-22 | @NicoleLawder | Some minor issues, hopefully at gold standard 12/11/25 |
 
 | 1906 | @NicoleLawder | |
 
